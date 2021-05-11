@@ -24,8 +24,6 @@ This guide is for those who've never used Unity and want to get started with thi
 4. Go to the directory that contains this project
 5. In this project, select the folder '3d-cluster-unity'
 
-## Add Addressable Assets
-
 ## Install Visual Studio Code (optional)
 This is to install an Interactive Developer Environment (IDE) that can be used for C# programming
 
