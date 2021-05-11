@@ -6,7 +6,7 @@ This guide is for those who've never used Unity and want to get started with thi
 
 ## Install Unity
 
-1. Install Unity Hub from Unity [https://unity3d.com/get-unity/download]
+1. Install Unity Hub from Unity [https://unity3d.com/get-unity/download](https://unity3d.com/get-unity/download)
 2. Once the Unity Hub is installed, open it
 3. In Unity Hub, select Installs
 4. In Installs, select Add
