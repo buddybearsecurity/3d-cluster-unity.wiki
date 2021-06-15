@@ -103,7 +103,7 @@ When the cluster is initialized, all the stars will show in the hierarchy view w
 ## Understanding the Star Prefab Parts
 Under the Star GameObject hierarchy, there are two children. In the Star Sphere, the scale is set to 0.01 and that is hard-coded at this point in the `StarTypes` script. 
 
-The tail GameObject is visible when the stars are moving to help show their displacement in 3D space. 
+The Trail GameObject is visible when the stars are moving to help show their displacement in 3D space. 
 
 ![Star Sphere information while in play mode](https://github.com/clowatt/3d-cluster-unity/blob/main/documentation/StarInfoInPlay.png?raw=true)
 
