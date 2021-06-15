@@ -9,12 +9,17 @@ This guide is for those who've never used Unity and want to get started with thi
 1. Install Unity Hub from Unity [https://unity3d.com/get-unity/download](https://unity3d.com/get-unity/download)
 2. Once the Unity Hub is installed, open it
 3. In Unity Hub, select Installs
+![Unity installs window](https://github.com/clowatt/3d-cluster-unity/blob/main/documentation/Unity%20Hub%20-%20Installs.png?raw=true)
 4. In Installs, select Add
 5. Select a version required; this project is built with Unity 2020.3.61f
+![Install versions](https://github.com/clowatt/3d-cluster-unity/blob/main/documentation/Select%20Unity%20Version.png?raw=true)
 6. Select Next, and choose which modules to be along side with it. 
     1. If you do not have a Visual Studio Code editor, select that option (optional).
     2. It is recommended to select WebGL Build Support, as well as Documentation
+![Adding Modules](https://github.com/clowatt/3d-cluster-unity/blob/main/documentation/Add%20Modules.png?raw=true)
 7. Select Done
+8. This will show the install in progress, and it may take a while
+![install in progress](https://github.com/clowatt/3d-cluster-unity/blob/main/documentation/Installing.png?raw=true)
 
 ## Create a Unity Project
 
