@@ -25,10 +25,11 @@ This guide is for those who've never used Unity and want to get started with thi
 
 1. Download this project, and place it in a directory of your choosing 
 2. Open Unity Hub
-3. In Projects, select Add
+3. In Projects, select Add (In reality there will be no project listed)
+![Project Folder](https://github.com/clowatt/3d-cluster-unity/blob/main/documentation/LaunchProject.png?raw=true)
 4. Go to the directory that contains this project
 5. In this project, select the folder '3d-cluster-unity'
-
+![Selecting the folder in the browser](https://github.com/clowatt/3d-cluster-unity/blob/main/documentation/Selecting%20the%20folder%20in%20Unity%20Add.png?raw=true)
 ## Install Visual Studio Code (optional)
 This is to install an Interactive Developer Environment (IDE) that can be used for C# programming
 
